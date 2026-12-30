@@ -6,7 +6,7 @@ Do your README, website and store listing say the same thing?
 
 You change a price or ship a new version, update one page and forget another. `same-story` reads your pages and points to the file and line that disagree.
 
-Python 3.9+, standard library only. It reads local files, runs nothing and never goes online.
+Python 3.10+, standard library only. It reads local files, runs nothing and never goes online.
 
 ## Try it
 
