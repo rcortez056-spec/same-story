@@ -1,0 +1,3 @@
+Recipe Box, version 1.1.0
+Personal license $15, Team license $59
+24 tests
